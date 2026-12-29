@@ -9,7 +9,7 @@
     "defaultInputScope": "alphanumericHalfWidth",
     "defaultProfile": "{22222222-2222-2222-2222-222222222222}",
     "experimental.enableColorSelection": true,
-    "firstWindowPreference": "persistedLayoutAndContent",
+    "firstWindowPreference": "persistedLayout",
     "focusFollowMouse": true,
     "keybindings":
     [
