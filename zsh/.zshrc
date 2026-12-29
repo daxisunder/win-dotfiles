@@ -2,10 +2,12 @@
 [[ $- != *i* ]] && return
 
 # XDG Base Directory specification
-export XDG_CONFIG_HOME="$HOME/.config"
-export XDG_CACHE_HOME="$HOME/.cache"
-export XDG_DATA_HOME="$HOME/.local/share"
-export XDG_STATE_HOME="$HOME/.local/state"
+if [[ "$OSTYPE" != "msys"* && "$OSTYPE" != "cygwin"* ]]; then
+  export XDG_CONFIG_HOME="$HOME/.config"
+  export XDG_CACHE_HOME="$HOME/.cache"
+  export XDG_DATA_HOME="$HOME/.local/share"
+  export XDG_STATE_HOME="$HOME/.local/state"
+fi
 
 # User & Scoop paths
 export PATH="/usr/local/bin:/usr/bin/:/bin:$HOME/bin:$HOME/.local/bin:$HOME/scoop/shims:$PATH"
