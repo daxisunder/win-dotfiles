@@ -53,14 +53,14 @@ setopt no_case_glob no_case_match glob_dots glob_complete extended_glob numeric_
 setopt auto_menu menu_complete list_packed auto_list complete_in_word
 setopt correct auto_cd prompt_subst interactive_comments chase_links
 
-# Waiting dots
-expand-or-complete-with-dots() {
-  echo -n "\e[31m…\e[0m"
-  zle expand-or-complete
-  zle redisplay
-}
-zle -N expand-or-complete-with-dots
-bindkey "^I" expand-or-complete-with-dots
+# # Waiting dots
+# expand-or-complete-with-dots() {
+#   echo -n "\e[31m…\e[0m"
+#   zle expand-or-complete
+#   zle redisplay
+# }
+# zle -N expand-or-complete-with-dots
+# bindkey "^I" expand-or-complete-with-dots
 
 fpath+=${ZSH_CUSTOM:-${ZSH:-~/.oh-my-zsh}/custom}/plugins/zsh-completions/src
 autoload -U compinit && compinit
@@ -69,6 +69,7 @@ autoload -U compinit && compinit
 export ZSH="$HOME/.oh-my-zsh"
 if [[ -f "$ZSH/oh-my-zsh.sh" ]]; then
   plugins=(
+    fzf-tab
     safe-paste
     vi-mode
     zoxide
@@ -213,10 +214,17 @@ mkz() {
 # Optional tools (loaded only if installed on Windows)
 command -v zoxide >/dev/null 2>&1 && eval "$(zoxide init zsh)"
 command -v carapace >/dev/null 2>&1 && source <(carapace _carapace)
+zmodload zsh/complist
+zstyle ':completion:*' menu select=1
+zstyle ':completion:*' group-name ''
+zstyle ':completion:*:descriptions' format $'\e[1;34m-- %d --\e[0m'
+zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
+# Enable fzf-tab popup + directory/file previews using eza and bat
+zstyle ':fzf-tab:*' use-fzf-default-opts yes
+zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza -1 --icons --color=always $realpath'
+zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza -1 --icons --color=always $realpath'
 command -v tv >/dev/null 2>&1 && eval "$(tv init zsh)"
 command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh)"
-
-# Sync win-dotfiles repo
 
 # Sync win-dotfiles repo
 sync-dots() {

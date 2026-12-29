@@ -9,8 +9,8 @@
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-29T13:28:19+01:00",
-            "Manifests": 2484
+            "Updated": "2026-12-29T18:14:54+01:00",
+            "Manifests": 2485
         },
         {
             "Name": "nerd-fonts",
@@ -45,6 +45,13 @@
             "Version": "0.27.0",
             "Source": "main",
             "Updated": "2026-12-29T12:19:00.654236+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "carapace-bin",
+            "Version": "1.8.6",
+            "Source": "extras",
+            "Updated": "2026-12-29T21:06:21.7975231+01:00",
             "Info": ""
         },
         {
@@ -94,6 +101,13 @@
             "Version": "2.56.1.2",
             "Source": "main",
             "Updated": "2026-12-29T12:17:37.5151229+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "go",
+            "Version": "1.27.5",
+            "Source": "main",
+            "Updated": "2026-12-29T20:30:45.4018397+01:00",
             "Info": ""
         },
         {
