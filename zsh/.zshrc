@@ -231,8 +231,8 @@ sync-dots() {
   [[ -f "$wt_settings" ]] && cp -f "$wt_settings" "$repo_dir/windows-terminal/settings.json"
   [[ -f "$ps_profile" ]] && cp -f "$ps_profile" "$repo_dir/powershell/Microsoft.PowerShell_profile.ps1"
   [[ -f "$ahk_script" ]] && cp -f "$ahk_script" "$repo_dir/autohotkey/hotkeys.ahk"
-  [[ -f "$HOME/.zshrc" ]] && cp -f "$HOME/.zshrc" "$repo_dir/zsh/.zshrc"
-  [[ -f "$HOME/.p10k.zsh" ]] && cp -f "$HOME/.p10k.zsh" "$repo_dir/zsh/.p10k.zsh"
+  [[ -f "$HOME/.zshrc" ]] && cp -f "$HOME/.zshrc" -ef "$repo_dir/zsh/.zshrc"
+  [[ -f "$HOME/.p10k.zsh" ]] && cp -f "$HOME/.p10k.zsh" -ef "$repo_dir/zsh/.p10k.zsh"
 
   if command -v scoop >/dev/null 2>&1; then
     scoop export > "$repo_dir/scoop/scoopfile.json"
