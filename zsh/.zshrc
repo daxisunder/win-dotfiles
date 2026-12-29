@@ -217,11 +217,14 @@ command -v tv >/dev/null 2>&1 && eval "$(tv init zsh)"
 command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh)"
 
 # Sync win-dotfiles repo
+
+# Sync win-dotfiles repo
 sync-dots() {
-  local repo_dir="$HOME/win-dotfiles"
-  local wt_settings="$HOME/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json"
-  local ps_profile="$HOME/Documents/PowerShell/Microsoft.PowerShell_profile.ps1"
-  local ahk_script="$HOME/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/hotkeys.ahk"
+  local win_home="/c/Users/$USER"
+  local repo_dir="$win_home/win-dotfiles"
+  local wt_settings="$win_home/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json"
+  local ps_profile="$win_home/Documents/PowerShell/Microsoft.PowerShell_profile.ps1"
+  local ahk_script="$win_home/AppData/Roaming/Microsoft/Windows/Start Menu/Programs/Startup/hotkeys.ahk"
 
   mkdir -p "$repo_dir/zsh" "$repo_dir/windows-terminal" "$repo_dir/powershell" "$repo_dir/autohotkey" "$repo_dir/scoop"
 
@@ -233,14 +236,15 @@ sync-dots() {
 
   if command -v scoop >/dev/null 2>&1; then
     scoop export > "$repo_dir/scoop/scoopfile.json"
-  elif [[ -x "$HOME/scoop/shims/scoop" ]]; then
-    "$HOME/scoop/shims/scoop" export > "$repo_dir/scoop/scoopfile.json"
+  elif [[ -x "/d/DevData/scoop/shims/scoop" ]]; then
+    "/d/DevData/scoop/shims/scoop" export > "$repo_dir/scoop/scoopfile.json"
   fi
 
   git -C "$repo_dir" add .
   git -C "$repo_dir" commit -m "Update Windows configs ($(date '+%Y-%m-%d %H:%M'))"
   git -C "$repo_dir" push
 }
+
 
 # gitstatusd error reporting
 GITSTATUS_LOG_LEVEL=DEBUG

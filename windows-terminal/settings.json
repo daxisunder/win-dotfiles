@@ -76,20 +76,20 @@
                 "name": "PowerShell",
                 "source": "Windows.Terminal.PowershellCore"
             },
-	    {
-    		"colorScheme": "Tokyo Night OLED",
-    		"commandline": "C:\\Users\\daxis\\scoop\\apps\\msys2\\current\\usr\\bin\\zsh.exe -l -i",
-    		"environment": {
-        	    "CHERE_INVOKING": "1",
+            {
+                "colorScheme": "Tokyo Night OLED",
+                "commandline": "C:\\Users\\daxis\\scoop\\apps\\msys2\\current\\usr\\bin\\zsh.exe -l -i",
+                "environment":
+                {
+                    "CHERE_INVOKING": "1",
                     "MSYS2_PATH_TYPE": "inherit",
-        	    "MSYSTEM": "UCRT64"
-    	    	},
-    		"guid": "{22222222-2222-2222-2222-222222222222}",
-    		"hidden": false,
-    		"name": "Zsh (MSYS2)",
-    		"startingDirectory": "%USERPROFILE%"
-	    }
-
+                    "MSYSTEM": "UCRT64"
+                },
+                "guid": "{22222222-2222-2222-2222-222222222222}",
+                "hidden": false,
+                "name": "Zsh (MSYS2)",
+                "startingDirectory": "%USERPROFILE%"
+            }
         ]
     },
     "schemes":

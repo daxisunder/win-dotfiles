@@ -3,13 +3,13 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-29T05:35:23+01:00",
-            "Manifests": 1768
+            "Updated": "2026-12-29T17:24:19+01:00",
+            "Manifests": 1771
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-29T05:34:12+01:00",
+            "Updated": "2026-12-29T13:28:19+01:00",
             "Manifests": 2484
         },
         {
@@ -30,210 +30,217 @@
             "Name": "7zip",
             "Version": "26.06",
             "Source": "main",
-            "Updated": "2026-12-28T22:34:24.3973866+01:00",
+            "Updated": "2026-12-29T12:16:44.4884036+01:00",
             "Info": ""
         },
         {
             "Name": "autohotkey",
             "Version": "2.0.35",
             "Source": "extras",
-            "Updated": "2026-12-29T03:46:44.4526374+01:00",
+            "Updated": "2026-12-29T12:18:57.7718221+01:00",
             "Info": ""
         },
         {
             "Name": "bat",
             "Version": "0.27.0",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:20.3261356+01:00",
+            "Updated": "2026-12-29T12:19:00.654236+01:00",
             "Info": ""
         },
         {
             "Name": "dark",
             "Version": "3.14.1",
             "Source": "main",
-            "Updated": "2026-12-29T00:19:12.9905958+01:00",
+            "Updated": "2026-12-29T12:19:04.3957459+01:00",
             "Info": ""
         },
         {
             "Name": "eza",
             "Version": "0.23.5",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:16.6711139+01:00",
+            "Updated": "2026-12-29T12:19:06.3256086+01:00",
             "Info": ""
         },
         {
             "Name": "fd",
             "Version": "10.5.2",
             "Source": "main",
-            "Updated": "2026-12-28T23:19:39.9679915+01:00",
+            "Updated": "2026-12-29T12:19:09.370507+01:00",
             "Info": ""
         },
         {
             "Name": "fzf",
             "Version": "0.77.0",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:21.543463+01:00",
+            "Updated": "2026-12-29T12:19:11.2188107+01:00",
             "Info": ""
         },
         {
             "Name": "gcc",
             "Version": "15.2.0",
             "Source": "main",
-            "Updated": "2026-12-28T23:21:03.1129693+01:00",
+            "Updated": "2026-12-29T12:20:08.3839708+01:00",
             "Info": ""
         },
         {
             "Name": "gh",
             "Version": "2.108.0",
             "Source": "main",
-            "Updated": "2026-12-29T05:00:34.5201782+01:00",
+            "Updated": "2026-12-29T12:20:15.0794084+01:00",
             "Info": ""
         },
         {
             "Name": "git",
             "Version": "2.56.1.2",
             "Source": "main",
-            "Updated": "2026-12-28T22:37:52.357988+01:00",
+            "Updated": "2026-12-29T12:17:37.5151229+01:00",
             "Info": ""
         },
         {
             "Name": "gzip",
             "Version": "1.3.12",
             "Source": "main",
-            "Updated": "2026-12-29T01:25:20.5243469+01:00",
+            "Updated": "2026-12-29T12:20:18.3945071+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "harper",
+            "Version": "3.4.0",
+            "Source": "main",
+            "Updated": "2026-12-29T19:42:20.7413711+01:00",
             "Info": ""
         },
         {
             "Name": "jdtls",
             "Version": "1.65.0-202612181942",
             "Source": "main",
-            "Updated": "2026-12-29T00:11:42.3885269+01:00",
+            "Updated": "2026-12-29T12:20:41.6087329+01:00",
             "Info": ""
         },
         {
             "Name": "JetBrainsMono-NF",
             "Version": "3.5.1",
             "Source": "nerd-fonts",
-            "Updated": "2026-12-28T23:42:03.8550008+01:00",
+            "Updated": "2026-12-29T12:21:44.0130231+01:00",
             "Info": ""
         },
         {
             "Name": "less",
             "Version": "710",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:47.5804697+01:00",
+            "Updated": "2026-12-29T12:21:45.3478284+01:00",
             "Info": ""
         },
         {
             "Name": "llvm",
             "Version": "23.1.7",
             "Source": "main",
-            "Updated": "2026-12-29T01:06:48.0337844+01:00",
+            "Updated": "2026-12-29T17:20:29.3856532+01:00",
             "Info": ""
         },
         {
             "Name": "make",
             "Version": "4.4.1",
             "Source": "main",
-            "Updated": "2026-12-29T00:00:30.4510268+01:00",
+            "Updated": "2026-12-29T17:20:32.4025658+01:00",
             "Info": ""
         },
         {
             "Name": "msys2",
             "Version": "2026-12-16",
             "Source": "main",
-            "Updated": "2026-12-28T23:53:17.3873554+01:00",
+            "Updated": "2026-12-29T17:21:43.6056889+01:00",
             "Info": ""
         },
         {
             "Name": "neovim",
             "Version": "0.13.0",
             "Source": "main",
-            "Updated": "2026-12-28T22:46:35.681907+01:00",
+            "Updated": "2026-12-29T17:22:00.7144249+01:00",
             "Info": ""
         },
         {
             "Name": "nodejs-lts",
             "Version": "26.15.1",
             "Source": "main",
-            "Updated": "2026-12-28T23:22:28.6688069+01:00",
+            "Updated": "2026-12-29T17:22:30.4304028+01:00",
             "Info": ""
         },
         {
             "Name": "openjdk",
             "Version": "27.0.1.0.3-1",
             "Source": "java",
-            "Updated": "2026-12-29T00:19:10.1369435+01:00",
+            "Updated": "2026-12-29T17:25:13.8749541+01:00",
             "Info": ""
         },
         {
             "Name": "perl",
             "Version": "5.42.3.2",
             "Source": "main",
-            "Updated": "2026-12-28T23:35:37.0291707+01:00",
+            "Updated": "2026-12-29T17:29:11.6989629+01:00",
             "Info": ""
         },
         {
             "Name": "python",
             "Version": "3.15.3",
             "Source": "main",
-            "Updated": "2026-12-29T00:20:12.4973626+01:00",
+            "Updated": "2026-12-29T17:30:23.0516247+01:00",
             "Info": ""
         },
         {
             "Name": "ripgrep",
             "Version": "16.0.0",
             "Source": "main",
-            "Updated": "2026-12-28T23:19:38.9351022+01:00",
+            "Updated": "2026-12-29T17:30:25.5091946+01:00",
             "Info": ""
         },
         {
             "Name": "ruby",
             "Version": "4.1.0-1",
             "Source": "main",
-            "Updated": "2026-12-28T23:46:46.1434491+01:00",
+            "Updated": "2026-12-29T17:31:51.3828746+01:00",
             "Info": ""
         },
         {
             "Name": "scoop-search",
             "Version": "2.1.0",
             "Source": "main",
-            "Updated": "2026-12-28T22:34:45.5489874+01:00",
+            "Updated": "2026-12-29T17:31:52.8153366+01:00",
             "Info": ""
         },
         {
             "Name": "starship",
             "Version": "1.28.1",
             "Source": "main",
-            "Updated": "2026-12-29T03:12:52.0807585+01:00",
+            "Updated": "2026-12-29T17:31:56.1098051+01:00",
             "Info": ""
         },
         {
             "Name": "tar",
             "Version": "1.23",
             "Source": "main",
-            "Updated": "2026-12-29T01:25:25.4764879+01:00",
+            "Updated": "2026-12-29T17:32:05.2501026+01:00",
             "Info": ""
         },
         {
             "Name": "tree-sitter",
             "Version": "0.27.3",
             "Source": "main",
-            "Updated": "2026-12-28T23:55:25.6824976+01:00",
+            "Updated": "2026-12-29T17:32:07.847091+01:00",
             "Info": ""
         },
         {
             "Name": "yazi",
             "Version": "26.9.1",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:26.5565849+01:00",
+            "Updated": "2026-12-29T17:32:17.8589847+01:00",
             "Info": ""
         },
         {
             "Name": "zoxide",
             "Version": "0.11.0",
             "Source": "main",
-            "Updated": "2026-12-29T05:17:22.2199071+01:00",
+            "Updated": "2026-12-29T17:32:19.1918923+01:00",
             "Info": ""
         }
     ]
