@@ -3,7 +3,7 @@
     "$schema": "https://aka.ms/terminal-profiles-schema",
     "actions": [],
     "alwaysShowNotificationIcon": true,
-    "centerOnLaunch": true,
+    "centerOnLaunch": false,
     "copyFormatting": "all",
     "copyOnSelect": true,
     "defaultInputScope": "alphanumericHalfWidth",
@@ -123,5 +123,5 @@
     "themes": [],
     "useAcrylicInTabRow": true,
     "warning.confirmCloseAllTabs": false,
-    "windowingBehavior": "useNew"
+    "windowingBehavior": "useAnyExisting"
 }
