@@ -52,3 +52,18 @@ function .. { Set-Location .. }
 function ... { Set-Location ..\.. }
 function which ($cmd) { (Get-Command $cmd -ErrorAction SilentlyContinue).Source }
 function reload { . $PROFILE }
+
+function sync-dots {
+    $repoDir = "$env:USERPROFILE\win-dotfiles"
+    $startup = [Environment]::GetFolderPath("Startup")
+    $wtSettings = "$env:LOCALAPPDATA\Packages\Microsoft.WindowsTerminal_8wekyb3d8bbwe\LocalState\settings.json"
+
+    Copy-Item $wtSettings "$repoDir\windows-terminal\settings.json" -Force
+    Copy-Item $PROFILE "$repoDir\powershell\Microsoft.PowerShell_profile.ps1" -Force
+    Copy-Item "$startup\hotkeys.ahk" "$repoDir\autohotkey\hotkeys.ahk" -Force
+    scoop export > "$repoDir\scoop\scoopfile.json"
+
+    git -C $repoDir add .
+    git -C $repoDir commit -m "Update Windows configs ($(Get-Date -Format 'yyyy-MM-dd HH:mm'))"
+    git -C $repoDir push
+}

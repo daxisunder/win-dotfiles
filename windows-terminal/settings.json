@@ -7,7 +7,7 @@
     "copyFormatting": "all",
     "copyOnSelect": true,
     "defaultInputScope": "alphanumericHalfWidth",
-    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "defaultProfile": "{22222222-2222-2222-2222-222222222222}",
     "experimental.enableColorSelection": true,
     "firstWindowPreference": "persistedLayoutAndContent",
     "focusFollowMouse": true,
@@ -75,7 +75,21 @@
                 "hidden": false,
                 "name": "PowerShell",
                 "source": "Windows.Terminal.PowershellCore"
-            }
+            },
+	    {
+    		"colorScheme": "Tokyo Night OLED",
+    		"commandline": "C:\\Users\\daxis\\scoop\\apps\\msys2\\current\\usr\\bin\\zsh.exe -l -i",
+    		"environment": {
+        	    "CHERE_INVOKING": "1",
+                    "MSYS2_PATH_TYPE": "inherit",
+        	    "MSYSTEM": "UCRT64"
+    	    	},
+    		"guid": "{22222222-2222-2222-2222-222222222222}",
+    		"hidden": false,
+    		"name": "Zsh (MSYS2)",
+    		"startingDirectory": "%USERPROFILE%"
+	    }
+
         ]
     },
     "schemes":

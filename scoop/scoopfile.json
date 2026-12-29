@@ -3,13 +3,13 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-29T01:49:19+01:00",
+            "Updated": "2026-12-29T05:35:23+01:00",
             "Manifests": 1768
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-29T01:48:22+01:00",
+            "Updated": "2026-12-29T05:34:12+01:00",
             "Manifests": 2484
         },
         {
@@ -41,6 +41,13 @@
             "Info": ""
         },
         {
+            "Name": "bat",
+            "Version": "0.27.0",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:20.3261356+01:00",
+            "Info": ""
+        },
+        {
             "Name": "dark",
             "Version": "3.14.1",
             "Source": "main",
@@ -48,10 +55,24 @@
             "Info": ""
         },
         {
+            "Name": "eza",
+            "Version": "0.23.5",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:16.6711139+01:00",
+            "Info": ""
+        },
+        {
             "Name": "fd",
             "Version": "10.5.2",
             "Source": "main",
             "Updated": "2026-12-28T23:19:39.9679915+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "fzf",
+            "Version": "0.77.0",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:21.543463+01:00",
             "Info": ""
         },
         {
@@ -94,6 +115,13 @@
             "Version": "3.5.1",
             "Source": "nerd-fonts",
             "Updated": "2026-12-28T23:42:03.8550008+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "less",
+            "Version": "710",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:47.5804697+01:00",
             "Info": ""
         },
         {
@@ -192,6 +220,20 @@
             "Version": "0.27.3",
             "Source": "main",
             "Updated": "2026-12-28T23:55:25.6824976+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "yazi",
+            "Version": "26.9.1",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:26.5565849+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "zoxide",
+            "Version": "0.11.0",
+            "Source": "main",
+            "Updated": "2026-12-29T05:17:22.2199071+01:00",
             "Info": ""
         }
     ]
