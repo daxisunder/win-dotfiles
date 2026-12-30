@@ -22,6 +22,11 @@ export ANTHROPIC_MODEL="auto/best-free"
 [[ -f "$HOME/projects/dotfiles/api.env" ]] && source "$HOME/projects/dotfiles/api.env"
 [[ -f "$HOME/.local/bin/env" ]] && . "$HOME/.local/bin/env"
 
+# Lazygit path
+lazygit() {
+    PATH="/d/DevData/scoop/shims:$PATH" command lazygit "$@"
+}
+
 # Prompt (Powerlevel10k if installed, else Starship)
 if [[ -d "${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/themes/powerlevel10k" ]]; then
   ZSH_THEME="powerlevel10k/powerlevel10k"

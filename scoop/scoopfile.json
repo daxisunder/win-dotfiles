@@ -3,13 +3,13 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-30T13:28:46+01:00",
-            "Manifests": 1771
+            "Updated": "2026-12-30T17:23:13+01:00",
+            "Manifests": 1774
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-30T13:45:11+01:00",
+            "Updated": "2026-12-30T17:23:04+01:00",
             "Manifests": 2485
         },
         {
@@ -136,6 +136,13 @@
             "Version": "3.5.1",
             "Source": "nerd-fonts",
             "Updated": "2026-12-29T12:21:44.0130231+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "lazygit",
+            "Version": "0.69.0",
+            "Source": "extras",
+            "Updated": "2026-12-30T20:23:57.9051863+01:00",
             "Info": ""
         },
         {
