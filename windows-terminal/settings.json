@@ -9,7 +9,7 @@
     "defaultInputScope": "alphanumericHalfWidth",
     "defaultProfile": "{22222222-2222-2222-2222-222222222222}",
     "experimental.enableColorSelection": true,
-    "firstWindowPreference": "persistedLayout",
+    "firstWindowPreference": "persistedLayoutAndContent",
     "focusFollowMouse": true,
     "keybindings":
     [
@@ -36,18 +36,23 @@
     {
         "defaults":
         {
+            "adjustIndistinguishableColors": "never",
             "antialiasingMode": "cleartype",
             "bellStyle": "taskbar",
             "colorScheme": "Tokyo Night OLED",
+            "cursorShape": "filledBox",
             "elevate": false,
             "font":
             {
+                "cellHeight": "1.2",
                 "face": "JetBrainsMonoNL Nerd Font",
-                "size": 14,
+                "size": 11,
                 "weight": "normal"
             },
             "icon": "\u03bb",
-            "selectionBackground": null
+            "scrollbarState": "hidden",
+            "selectionBackground": null,
+            "useAcrylic": true
         },
         "list":
         [
@@ -123,5 +128,5 @@
     "themes": [],
     "useAcrylicInTabRow": true,
     "warning.confirmCloseAllTabs": false,
-    "windowingBehavior": "useAnyExisting"
+    "windowingBehavior": "useNew"
 }
