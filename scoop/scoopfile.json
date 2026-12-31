@@ -3,13 +3,13 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-31T01:38:24+01:00",
+            "Updated": "2026-12-31T09:26:17+01:00",
             "Manifests": 1774
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-31T01:39:06+01:00",
+            "Updated": "2026-12-31T09:26:21+01:00",
             "Manifests": 2486
         },
         {
@@ -21,7 +21,7 @@
         {
             "Name": "java",
             "Source": "https://github.com/ScoopInstaller/Java",
-            "Updated": "2026-12-30T07:32:26+01:00",
+            "Updated": "2026-12-31T07:25:11+01:00",
             "Manifests": 338
         }
     ],
@@ -35,9 +35,9 @@
         },
         {
             "Name": "atuin",
-            "Version": "18.30.0",
+            "Version": "18.30.1",
             "Source": "main",
-            "Updated": "2026-12-31T05:59:45.5513116+01:00",
+            "Updated": "2026-12-31T09:44:32.6560353+01:00",
             "Info": ""
         },
         {
@@ -195,6 +195,20 @@
             "Info": ""
         },
         {
+            "Name": "obs-studio",
+            "Version": "33.1.0",
+            "Source": "extras",
+            "Updated": "2026-12-31T08:22:34.4679409+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "ollama",
+            "Version": "0.40.26",
+            "Source": "main",
+            "Updated": "2026-12-31T10:17:45.9618136+01:00",
+            "Info": ""
+        },
+        {
             "Name": "openjdk",
             "Version": "27.0.1.0.3-1",
             "Source": "java",
@@ -234,6 +248,13 @@
             "Version": "2.1.0",
             "Source": "main",
             "Updated": "2026-12-29T17:31:52.8153366+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "scrcpy",
+            "Version": "5.2",
+            "Source": "main",
+            "Updated": "2026-12-31T07:26:39.9286359+01:00",
             "Info": ""
         },
         {

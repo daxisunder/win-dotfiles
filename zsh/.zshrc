@@ -119,6 +119,8 @@ alias dv='dirs -v'
 alias grep='grep --color=auto'
 alias fz="fzf --preview-window=right:75% --preview 'bat -n --color=always {}'"
 alias zsh='nvim ~/.zshrc'
+# For starting ollama (Gemma 4 abliterated)
+alias gemma4='pgrep -x ollama >/dev/null || (nohup ollama serve >/dev/null 2>&1 & sleep 2); ollama run hf.co/huihui-ai/Huihui-gemma-4-E2B-it-qat-q4_0-unquantized-abliterated-GGUF:latest'
 
 ZLE_RPROMPT_INDENT=0
 typeset -A ZSH_HIGHLIGHT_STYLES
