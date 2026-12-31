@@ -74,7 +74,6 @@ autoload -U compinit && compinit
 export ZSH="$HOME/.oh-my-zsh"
 if [[ -f "$ZSH/oh-my-zsh.sh" ]]; then
   plugins=(
-    fzf-tab
     safe-paste
     vi-mode
     zoxide
@@ -162,21 +161,6 @@ function ex {
   done
 }
 
-# FZF integration + Tokyo Night theme (using clip.exe on Windows)
-if command -v fzf >/dev/null 2>&1; then
-  source <(fzf --zsh)
-  export FZF_DEFAULT_OPTS=" \
-    --style=full --highlight-line --info=inline-right --ansi \
-    --color=bg+:#1a1b26 --color=border:#1a1b26 --color=fg:#c0caf5 \
-    --color=gutter:#16161e --color=header:#ff9e64 --color=hl+:#ff899d \
-    --color=hl:#9fe044 --color=info:#545c7e --color=marker:#ff007c \
-    --color=pointer:#ff007c --color=prompt:#2ac3de --color=query:#c0caf5:regular \
-    --color=scrollbar:#000000 --color=separator:#ff9e64 --color=spinner:#ff007c"
-  export FZF_CTRL_T_OPTS="--walker-skip .git,node_modules,target --preview 'bat -n --color=always {}' --bind 'ctrl-/:change-preview-window(down|hidden|)'"
-  export FZF_ALT_C_OPTS="--walker-skip .git,node_modules,target --preview 'eza --tree --color=always {}'"
-  export FZF_CTRL_R_OPTS="--bind 'ctrl-y:execute-silent(echo -n {2..} | clip.exe)+abort' --color header:italic --header 'Press CTRL-Y to copy command into clipboard'"
-fi
-
 help() { "$@" --help 2>&1 | bat -plhelp; }
 
 # Yazi integration
@@ -224,16 +208,29 @@ zstyle ':completion:*' menu select=1
 zstyle ':completion:*' group-name ''
 zstyle ':completion:*:descriptions' format $'\e[1;34m-- %d --\e[0m'
 zstyle ':completion:*' list-colors ${(s.:.)LS_COLORS}
-# Enable fzf-tab popup + directory/file previews using eza and bat
-zstyle ':fzf-tab:*' use-fzf-default-opts yes
-zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza -1 --icons --color=always $realpath'
-zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza -1 --icons --color=always $realpath'
+
+# Television
 command -v tv >/dev/null 2>&1 && eval "$(tv init zsh)"
+
 # Atuin
 command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh)"
 bindkey '^[[A' atuin-up-search
 command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh --disable-ctrl-r)"
 
+# FZF integration + Tokyo Night theme (using clip.exe on Windows)
+if command -v fzf >/dev/null 2>&1; then
+  source <(fzf --zsh)
+  export FZF_DEFAULT_OPTS=" \
+    --style=full --highlight-line --info=inline-right --ansi \
+    --color=bg+:#1a1b26 --color=border:#1a1b26 --color=fg:#c0caf5 \
+    --color=gutter:#16161e --color=header:#ff9e64 --color=hl+:#ff899d \
+    --color=hl:#9fe044 --color=info:#545c7e --color=marker:#ff007c \
+    --color=pointer:#ff007c --color=prompt:#2ac3de --color=query:#c0caf5:regular \
+    --color=scrollbar:#000000 --color=separator:#ff9e64 --color=spinner:#ff007c"
+  export FZF_CTRL_T_OPTS="--walker-skip .git,node_modules,target --preview 'bat -n --color=always {}' --bind 'ctrl-/:change-preview-window(down|hidden|)'"
+  export FZF_ALT_C_OPTS="--walker-skip .git,node_modules,target --preview 'eza --tree --color=always {}'"
+  export FZF_CTRL_R_OPTS="--bind 'ctrl-y:execute-silent(echo -n {2..} | clip.exe)+abort' --color header:italic --header 'Press CTRL-Y to copy command into clipboard'"
+fi
 
 # Sync win-dotfiles repo
 sync-dots() {
@@ -262,7 +259,3 @@ sync-dots() {
   git -C "$repo_dir" commit -m "Update Windows configs ($(date '+%Y-%m-%d %H:%M'))"
   git -C "$repo_dir" push
 }
-
-
-# gitstatusd error reporting
-GITSTATUS_LOG_LEVEL=DEBUG
