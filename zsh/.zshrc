@@ -229,7 +229,11 @@ zstyle ':fzf-tab:*' use-fzf-default-opts yes
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'eza -1 --icons --color=always $realpath'
 zstyle ':fzf-tab:complete:__zoxide_z:*' fzf-preview 'eza -1 --icons --color=always $realpath'
 command -v tv >/dev/null 2>&1 && eval "$(tv init zsh)"
+# Atuin
 command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh)"
+bindkey '^[[A' atuin-up-search
+command -v atuin >/dev/null 2>&1 && eval "$(atuin init zsh --disable-ctrl-r)"
+
 
 # Sync win-dotfiles repo
 sync-dots() {

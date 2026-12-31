@@ -94,6 +94,12 @@
                 "hidden": false,
                 "name": "Zsh (MSYS2)",
                 "startingDirectory": "%USERPROFILE%"
+            },
+            {
+                "guid": "{354e874b-2e38-5e75-8d6c-941b77035ef8}",
+                "hidden": false,
+                "name": "Ubuntu",
+                "source": "Microsoft.WSL"
             }
         ]
     },

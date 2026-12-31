@@ -3,19 +3,19 @@
         {
             "Name": "main",
             "Source": "https://github.com/ScoopInstaller/Main",
-            "Updated": "2026-12-30T17:23:13+01:00",
+            "Updated": "2026-12-31T01:38:24+01:00",
             "Manifests": 1774
         },
         {
             "Name": "extras",
             "Source": "https://github.com/ScoopInstaller/Extras",
-            "Updated": "2026-12-30T17:23:04+01:00",
-            "Manifests": 2485
+            "Updated": "2026-12-31T01:39:06+01:00",
+            "Manifests": 2486
         },
         {
             "Name": "nerd-fonts",
             "Source": "https://github.com/matthewjberger/scoop-nerd-fonts",
-            "Updated": "2026-11-27T00:37:52+01:00",
+            "Updated": "2026-12-31T03:20:44+01:00",
             "Manifests": 367
         },
         {
@@ -31,6 +31,13 @@
             "Version": "26.07",
             "Source": "main",
             "Updated": "2026-12-30T13:54:37.9263621+01:00",
+            "Info": ""
+        },
+        {
+            "Name": "atuin",
+            "Version": "18.30.0",
+            "Source": "main",
+            "Updated": "2026-12-31T05:59:45.5513116+01:00",
             "Info": ""
         },
         {
@@ -126,9 +133,9 @@
         },
         {
             "Name": "jdtls",
-            "Version": "1.65.0-202612181942",
+            "Version": "1.65.0-202612302131",
             "Source": "main",
-            "Updated": "2026-12-29T12:20:41.6087329+01:00",
+            "Updated": "2026-12-31T05:25:09.130339+01:00",
             "Info": ""
         },
         {
